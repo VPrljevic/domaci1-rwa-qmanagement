@@ -21,13 +21,10 @@ mvn exec:java -Dexec.mainClass="org.exmaple.server.QodServer"
 mvn exec:java -Dexec.mainClass="org.exmaple.server.MainServer"
 ```
 
-Svaku komandu pokreni u posebnom terminal prozoru.
-
-Zatim otvori `http://localhost:8080/quotes`.
+Zatim otvoriti `http://localhost:8080/quotes`.
 
 ## Pokretanje iz IntelliJ-a
 
-1. Otvori `src/main/java/org/exmaple/server/QodServer.java` i pokreni njegovu `main` metodu.
-2. Otvori `src/main/java/org/exmaple/server/MainServer.java` i pokreni njegovu `main` metodu.
+1. Otvoriti `src/main/java/org/exmaple/server/QodServer.java` i pokrenuti njegovu `main` metodu.
+2. Otvoriti `src/main/java/org/exmaple/server/MainServer.java` i pokrenutu njegovu `main` metodu.
 3. Obe run konfiguracije treba da budu aktivne (`QodServer` na `8081`, `MainServer` na `8080`).
-
